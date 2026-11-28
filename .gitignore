@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# macOS metadata
+.DS_Store
