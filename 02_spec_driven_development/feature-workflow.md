@@ -4,8 +4,6 @@
 
 ## Prepare a feature
 
-**Start fresh.** Check for unfinished work, confirm the previous feature branch was merged into `main`, and confirm the next roadmap item still makes sense. Start a fresh agent session and point it to the specs.
-
 **One prompt for steps 1 and 2**
 
 > Find the next phase in `specs/roadmap.md` and create a feature branch. Read `specs/mission.md` and `specs/tech-stack.md`, then ask me about the feature scope. Once we agree, create `specs/<date>-<feature-name>/` with `requirements.md` for scope and decisions, `plan.md` for numbered task groups, and `validation.md` for checks to run before merging.
@@ -21,28 +19,28 @@
 
    > Create `specs/<date>-<feature-name>/` and draft `requirements.md`, `plan.md`, and `validation.md` based on our decisions. Number the task groups in `plan.md` and make the validation checks concrete.
 
-3. **Review the plan before coding.** Check that every requirement has a corresponding task and that the plan stays within scope. Point out any mismatch to the agent.
+3. **Review the plan before coding.** Check the plan against the requirements and scope.
 
    > Task group 2 goes beyond the scope in `requirements.md`. Revise `plan.md` to match the agreed scope, then show me what changed before starting implementation.
 
-4. **Finalize and commit the feature spec.** If review changes what you want, update `requirements.md` and align the plan and validation checks. Commit the reviewed spec on the feature branch before coding.
+4. **Finalize and commit the feature spec.** Keep the three files in sync and commit them before coding.
 
    > Update `requirements.md` to reflect this decision. Adjust `plan.md` and `validation.md` where it affects them, then show me the diff. Once I’ve reviewed it, commit the feature spec.
 
-5. **Implement from the reviewed plan.** For a large feature, ask for the first task group and review that diff before continuing. If work is already underway, have the agent check which groups are complete.
+5. **Implement from the reviewed plan.** For a large feature, review the first task group before continuing.
 
    > Read the reviewed feature spec and check the current branch. Implement the remaining task groups in `plan.md` in order. Flag any blocker or decision that changes the agreed scope.
 
-6. **Validate before merging.** Ask the agent to run the checks. Try the main user flow yourself and compare the result with the agreed behavior. Inspect code where the change carries risk or the checks leave gaps.
+6. **Validate before merging.** Run the checks, try the main user flow, and inspect risky changes.
 
    > Run the checks in `validation.md`. Report what passed, what failed, and what needs manual verification.
 
    - **The implementation misses a requirement.** Ask the agent to fix it and rerun the validation checks. Update `plan.md` if the fix changes the planned approach.
    - **You want different behavior.** Update `requirements.md` first. Revise `plan.md` and `validation.md` as needed, then ask the agent to implement the change and rerun the checks.
 
-   Read or debug a representative test to understand the change. Record recurring preferences in the spec or constitution. For large changes, ask for a second review with subagents and check their findings before applying fixes.
+   Read or debug a test to understand the change. Capture recurring preferences in the specs. For large changes, consider a second review with subagents.
 
-7. **Close the feature.** Commit the validated changes, update and commit the changelog, then merge the branch. Recheck the roadmap before starting again.
+7. **Close the feature.** Commit the validated changes, update and commit the changelog, then merge the branch.
 
 ## Plan the MVP
 

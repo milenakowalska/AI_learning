@@ -4,3 +4,4 @@ I use this repo to document what I’m learning about AI and keep my notes and m
 
 - [01_langgraph](01_langgraph/README.md) — my first project.
 - [02_spec_driven_development](02_spec_driven_development/notes.md) — course notes.
+- [03_agent_harness_engineering](03_agent_harness_engineering/notes.md) — course notes.
